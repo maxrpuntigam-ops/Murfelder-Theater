@@ -102,9 +102,27 @@
             margin-top: 40px;
         }
     </style>
+    <link rel="stylesheet" href="site-nav.css">
 </head>
 
 <body>
+
+    <nav class="site-nav" aria-label="Hauptmenü">
+        <ul>
+            <li><a href="index.html">Start</a></li>
+            <li class="hat-untermenue">
+                <button class="menu-toggle" type="button" aria-haspopup="true"
+                    onclick="this.parentElement.classList.toggle('offen')">Produktionen ▾</button>
+                <div class="untermenue">
+                    <a href="playback-2027.html">🎤 Benefiz-Playback-Show 2027<small>Unser nächster Auftritt</small></a>
+                    <a href="pension-schoeller.html">🎭 Pension Schöller 2026<small>Theaterstück · Rückblick</small></a>
+                    <a href="playback-2025.html">🎤 Benefiz-Playback-Show 2025<small>Rückblick</small></a>
+                </div>
+            </li>
+            <li><a href="Geschichte.html">Geschichte</a></li>
+            <li><a href="index.html#kontakt">Kontakt</a></li>
+        </ul>
+    </nav>
 
     <header>
         <p>Murfelder Theatermacher</p>
@@ -138,7 +156,7 @@
 
             <div class="placeholder-field">
                 <strong>Heute</strong>
-                Aktuell haben wir 16 Mitglieder und arbeiten motiviert an unserem nächsten Stück – mehr dazu bald hier!
+                Aktuell haben wir 16 Mitglieder. Als Nächstes steht 2027 wieder unsere <a href="playback-2027.html">Benefiz-Playback-Show</a> am Programm.
             </div>
         </section>
     </main>

@@ -5,20 +5,16 @@
     <meta charset="UTF-8">
     <link rel="icon" type="image/png" href="img/theater-masken.png">
     <meta property="og:image" content="img/theater-masken.png">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Murfelder Theatermacher | Theater in Straß in der Steiermark</title>
-    <meta name="description"
-        content="Die Murfelder Theatermacher aus Straß in der Steiermark: Rückblick auf 'Pension Schöller' 2026 und Neuigkeiten zum nächsten Stück.">
-    <meta name="keywords"
-        content="Theater, Murfelder Theatermacher, Theaterverein, Straß in der Steiermark, Pension Schöller, Rückblick">
+    <meta name="description" content="Die Murfelder Theatermacher aus Straß in der Steiermark: Theaterstücke, Benefiz-Playback-Shows und alle aktuellen Termine.">
     <meta name="google-site-verification" content="RfzTc2wuk0JTg3kr1WT5eZcU139J2gB_CVBBs1msYYw" />
-
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "TheaterGroup",
       "name": "Murfelder Theatermacher",
+      "foundingDate": "2019",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Straß in der Steiermark",
@@ -27,7 +23,6 @@
       }
     }
     </script>
-
     <style>
         body {
             font-family: "Segoe UI", Arial, sans-serif;
@@ -170,10 +165,75 @@
             font-size: 1.4em;
         }
 
+
+        .produktionen {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .produktion {
+            display: block;
+            border: 2px solid #fbeaea;
+            border-radius: 10px;
+            padding: 20px;
+            text-decoration: none;
+            color: #333;
+            transition: transform 0.15s, box-shadow 0.2s, border-color 0.2s;
+        }
+
+        .produktion:hover {
+            transform: translateY(-2px);
+            border-color: #7b1e1e;
+            box-shadow: 0 6px 18px rgba(123, 30, 30, 0.15);
+        }
+
+        .produktion .jahr {
+            display: inline-block;
+            background: #7b1e1e;
+            color: white;
+            border-radius: 4px;
+            padding: 2px 10px;
+            font-size: 0.85em;
+            font-weight: bold;
+        }
+
+        .produktion h3 {
+            color: #7b1e1e;
+            margin: 10px 0 6px;
+        }
+
+        .produktion.aktuell {
+            background: #fbeaea;
+            border-color: #7b1e1e;
+        }
+
+        .rhythmus li {
+            display: flex;
+            gap: 12px;
+        }
     </style>
+    <link rel="stylesheet" href="site-nav.css">
 </head>
 
 <body>
+
+    <nav class="site-nav" aria-label="Hauptmenü">
+        <ul>
+            <li><a href="index.html">Start</a></li>
+            <li class="hat-untermenue">
+                <button class="menu-toggle" type="button" aria-haspopup="true"
+                    onclick="this.parentElement.classList.toggle('offen')">Produktionen ▾</button>
+                <div class="untermenue">
+                    <a href="playback-2027.html">🎤 Benefiz-Playback-Show 2027<small>Unser nächster Auftritt</small></a>
+                    <a href="pension-schoeller.html">🎭 Pension Schöller 2026<small>Theaterstück · Rückblick</small></a>
+                    <a href="playback-2025.html">🎤 Benefiz-Playback-Show 2025<small>Rückblick</small></a>
+                </div>
+            </li>
+            <li><a href="Geschichte.html">Geschichte</a></li>
+            <li><a href="index.html#kontakt">Kontakt</a></li>
+        </ul>
+    </nav>
 
     <header>
         <img src="https://cdn.citiesapps.com/images/eyJidWNrZXQiOiJhcHBsaWNhdGlvbi1wcm9kLXBhZ2VzLWJ1Y2tldCIsImtleSI6ImViOWM2MzMxMDA0Y2MwNWM2YWFjZTc0Ni9pbWFnZXMvYmFubmVyLzE3MzEzMjA1MDkyODBfMjcyOTAxODQyXzQ3OTU4MzIyMDE3NzI5OV80MTg3NjU3MzkwMDI1NjQ4MzM0X24ucG5nIiwiZWRpdHMiOnsiY3JvcCI6eyJ3aWR0aCI6MTc1NCwiaGVpZ2h0Ijo3NTIsInRvcCI6MTU2LCJsZWZ0IjowfSwicm90YXRlIjowLCJyZXNpemUiOnsiZml0IjoiY292ZXIiLCJoZWlnaHQiOjU2Miwid2lkdGgiOjEzMTIsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZX19fQ=="
@@ -183,47 +243,43 @@
     </header>
 
     <main>
-        <div class="nav-buttons">
-            <a href="Spieler.html" class="nav-btn">
-                <span class="btn-icon">👥</span> Ensemble 2026
-            </a>
-            <a href="Stueck.html" class="nav-btn">
-                <span class="btn-icon">🎭</span> Rückblick: Pension Schöller
-            </a>
-            <a href="Geschichte.html" class="nav-btn">
-                <span class="btn-icon">📜</span> Geschichte des Vereins
-            </a>
-        </div>
-
-        <section id="rueckblick">
-            <h1>Danke für eine wunderbare Saison!</h1>
+        <section id="willkommen">
+            <h2>👋 Willkommen bei den Murfelder Theatermachern</h2>
             <p>
-                Im Mai 2026 haben wir im <strong>Heinz-Neubauer-Kultursaal</strong> die Komödie
-                <strong>„Pension Schöller"</strong> auf die Bühne gebracht. Ein herzliches Dankeschön an unser
-                Publikum, an alle Helferinnen und Helfer und an unser ganzes Ensemble – ihr habt diese Abende
-                zu etwas Besonderem gemacht!
+                Wir sind ein Laientheaterverein aus <strong>Straß in der Steiermark</strong> mit derzeit
+                <strong>16 Mitgliedern</strong>. Seit unserer Gründung 2019 bringen wir mit viel Herzblut
+                Komödien auf die Bühne und sorgen für Lachtränen bei Jung und Alt.
             </p>
-            <p>
-                Mehr zum Stück und zu unseren Darstellerinnen und Darstellern finden Sie im
-                <a href="Stueck.html">Rückblick</a> und beim <a href="Spieler.html">Ensemble 2026</a>.
-            </p>
+            <p>Mehr über uns erfahren Sie in unserer <a href="Geschichte.html">Vereinsgeschichte</a>.</p>
         </section>
 
-        <section class="highlight" id="naechstes-stueck">
-            <h2>🎬 Unser nächstes Stück</h2>
-            <p>
-                Wir arbeiten bereits an unserer nächsten Produktion. Titel, Termine und Kartenreservierung
-                verraten wir hier, sobald alles feststeht – schauen Sie bald wieder vorbei!
-            </p>
+        <section class="highlight" id="rhythmus">
+            <h2>🔁 Unser Rhythmus</h2>
+            <ul class="rhythmus">
+                <li><span>🎭</span><span>Alle <strong>zwei Jahre</strong> ein neues <strong>Theaterstück</strong></span></li>
+                <li><span>🎤</span><span>Dazwischen eine <strong>Benefiz-Playback-Show</strong> für einen guten Zweck</span></li>
+            </ul>
         </section>
 
-        <section id="spielort">
-            <h2>📍 Spielort</h2>
-            <address style="font-style: normal;">
-                <strong>Heinz-Neubauer-Kultursaal</strong><br>
-                Attemsallee 2a<br>
-                8472 Straß in der Steiermark
-            </address>
+        <section id="produktionen">
+            <h2>🎬 Unsere Produktionen</h2>
+            <div class="produktionen">
+                <a href="playback-2027.html" class="produktion aktuell">
+                    <span class="jahr">2027</span>
+                    <h3>🎤 Benefiz-Playback-Show</h3>
+                    <p>Unser nächster Auftritt! Termin und Details folgen in Kürze.</p>
+                </a>
+                <a href="pension-schoeller.html" class="produktion">
+                    <span class="jahr">2026</span>
+                    <h3>🎭 Pension Schöller</h3>
+                    <p>Die Komödie im Heinz-Neubauer-Kultursaal, Mai 2026. Zum Rückblick mit Stück und Ensemble.</p>
+                </a>
+                <a href="playback-2025.html" class="produktion">
+                    <span class="jahr">2025</span>
+                    <h3>🎤 Benefiz-Playback-Show</h3>
+                    <p>Unsere Show im Sommer 2025 für einen guten Zweck. Zum Rückblick.</p>
+                </a>
+            </div>
         </section>
 
         <section class="karten" id="kontakt">
