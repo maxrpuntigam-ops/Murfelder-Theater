@@ -17,7 +17,7 @@
         <div class="top-inner">
             <a class="logo" href="index.html"><img src="img/logo-kopf.png" alt="Murfelder Theatermacher"></a>
         </div>
-        <nav class="menu" aria-label="Hauptmenü"><a href="index.html">Start</a><a href="playback-2027.html">Playback-Show 2027</a><a href="pension-schoeller.html">Pension Schöller 2026</a><a href="playback-2025.html" class="aktiv">Playback-Show 2025</a><a href="Geschichte.html">Verein</a></nav>
+        <nav class="menu" aria-label="Hauptmenü"><a href="index.html">Start</a><a href="playback-2027.html">Playback-Show 2027</a><a href="pension-schoeller.html">Pension Schöller 2026</a><a href="playback-2025.html" class="aktiv">Playback-Show 2025</a><a href="killer-2024.html">Killer 2024</a><a href="Geschichte.html">Verein</a></nav>
     </header>
     <script>
         (function () {
@@ -126,7 +126,7 @@
 
     <script>
         (function () {
-            const links = Array.from(document.querySelectorAll('.galerie a'));
+            let links = [];
             const box = document.getElementById('lightbox');
             const bild = document.getElementById('lb-bild');
             const zaehler = document.getElementById('lb-zaehler');
@@ -147,8 +147,11 @@
                 document.body.style.overflow = '';
             }
 
-            links.forEach(function (a, i) {
-                a.addEventListener('click', function (e) { e.preventDefault(); zeige(i); });
+            document.querySelectorAll('.galerie').forEach(function (g) {
+                const gruppe = Array.from(g.querySelectorAll('a'));
+                gruppe.forEach(function (a, i) {
+                    a.addEventListener('click', function (e) { e.preventDefault(); links = gruppe; zeige(i); });
+                });
             });
             box.querySelector('.lb-schliessen').addEventListener('click', schliessen);
             box.querySelector('.lb-zurueck').addEventListener('click', function () { zeige(aktuell - 1); });
