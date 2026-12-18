@@ -1,0 +1,112 @@
+/* Gemeinsames Hauptmenü für alle Seiten */
+.site-nav {
+    background: #5e1515;
+    font-family: "Segoe UI", Arial, sans-serif;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.site-nav ul {
+    list-style: none;
+    margin: 0 auto;
+    padding: 0 10px;
+    max-width: 1000px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.site-nav li {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.site-nav a,
+.site-nav .menu-toggle {
+    display: block;
+    padding: 14px 18px;
+    color: white !important;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1em;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    line-height: 1.6;
+}
+
+.site-nav a:hover,
+.site-nav .menu-toggle:hover,
+.site-nav a.aktiv {
+    background: #7b1e1e;
+}
+
+.site-nav .untermenue {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    min-width: 260px;
+    background: white;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+    padding: 6px 0;
+    flex-direction: column;
+}
+
+.site-nav .untermenue a {
+    color: #7b1e1e !important;
+    font-weight: normal;
+    padding: 10px 18px;
+}
+
+.site-nav .untermenue a:hover {
+    background: #fbeaea;
+}
+
+.site-nav .untermenue small {
+    display: block;
+    color: #777;
+    font-size: 0.8em;
+}
+
+.site-nav .hat-untermenue:hover .untermenue,
+.site-nav .hat-untermenue:focus-within .untermenue,
+.site-nav .hat-untermenue.offen .untermenue {
+    display: flex;
+}
+
+.archiv-hinweis {
+    background: #fff4d6;
+    color: #5a4500;
+    text-align: center;
+    padding: 10px 15px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 0.95em;
+}
+
+.archiv-hinweis a {
+    color: #7b1e1e;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .site-nav a,
+    .site-nav .menu-toggle {
+        padding: 12px 10px;
+        font-size: 0.9em;
+    }
+
+    .site-nav .untermenue {
+        position: fixed;
+        left: 10px;
+        right: 10px;
+        top: auto;
+        min-width: 0;
+    }
+}

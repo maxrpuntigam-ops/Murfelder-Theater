@@ -98,8 +98,30 @@
             margin-top: 40px;
         }
     </style>
+    <link rel="stylesheet" href="site-nav.css">
 </head>
 <body>
+
+    <nav class="site-nav" aria-label="Hauptmenü">
+        <ul>
+            <li><a href="pension-schoeller.html">Start</a></li>
+            <li class="hat-untermenue">
+                <button class="menu-toggle" type="button" aria-haspopup="true"
+                    onclick="this.parentElement.classList.toggle('offen')">Produktionen ▾</button>
+                <div class="untermenue">
+                    <a href="playback-2027.html">🎤 Benefiz-Playback-Show 2027<small>Unser nächster Auftritt</small></a>
+                    <a href="pension-schoeller.html">🎭 Pension Schöller 2026<small>Theaterstück · Rückblick</small></a>
+                    <a href="playback-2025.html">🎤 Benefiz-Playback-Show 2025<small>Rückblick</small></a>
+                </div>
+            </li>
+            <li><a href="Geschichte.html">Geschichte</a></li>
+            <li><a href="index.html#kontakt">Kontakt</a></li>
+        </ul>
+    </nav>
+    <div class="archiv-hinweis">
+        📁 Archiv: „Pension Schöller" wurde im Mai 2026 gespielt. Hier geht's zu unserem nächsten Auftritt:
+        <a href="playback-2027.html">Benefiz-Playback-Show 2027</a>
+    </div>
 
 <header>
     <p>Murfelder Theatermacher präsentieren:</p>
@@ -108,7 +130,7 @@
 
 <main>
     <div class="nav-zurueck">
-        <a href="index.html">← Zurück zum Programm</a>
+        <a href="pension-schoeller.html">← Zurück zum Programm</a>
     </div>
 
     <section>
@@ -168,7 +190,7 @@
         </p>
 
         <div style="text-align:center; margin-top: 20px;">
-            <a href="index.html#tickets" class="cta-button">🎟️ Jetzt Karten reservieren</a>
+            <a href="pension-schoeller.html#tickets" class="cta-button">🎟️ Jetzt Karten reservieren</a>
         </div>
     </section>
 </main>
