@@ -199,6 +199,73 @@
             display: flex;
             gap: 12px;
         }
+        .galerie {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 8px;
+        }
+
+        .galerie-bild img {
+            width: 100%;
+            aspect-ratio: 3 / 2;
+            object-fit: cover;
+            border-radius: 6px;
+            display: block;
+            transition: transform 0.15s, box-shadow 0.2s;
+        }
+
+        .galerie-bild:hover img {
+            transform: scale(1.03);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+        }
+
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.92);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .lightbox[hidden] {
+            display: none;
+        }
+
+        .lightbox img {
+            max-width: 92vw;
+            max-height: 85vh;
+            border-radius: 6px;
+        }
+
+        .lightbox button {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.12);
+            color: white;
+            border: none;
+            font-size: 2em;
+            cursor: pointer;
+            border-radius: 50%;
+            width: 52px;
+            height: 52px;
+            line-height: 1;
+        }
+
+        .lightbox button:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .lb-schliessen { top: 15px; right: 15px; font-size: 1.4em !important; }
+        .lb-zurueck { left: 15px; top: 50%; transform: translateY(-50%); }
+        .lb-weiter { right: 15px; top: 50%; transform: translateY(-50%); }
+
+        .lb-zaehler {
+            position: absolute;
+            bottom: 10px;
+            color: #ccc;
+            font-size: 0.9em;
+        }
     </style>
     <link rel="stylesheet" href="site-nav.css">
 </head>
@@ -247,10 +314,81 @@
             </p>
         </section>
 
-        <section class="highlight" id="fotos">
+        <section id="fotos">
             <h2>📸 Fotos</h2>
-            <p>Die schönsten Bilder von der Show folgen hier in Kürze.</p>
+            <p>Eindrücke von unserer Show – zum Vergrößern einfach auf ein Bild tippen.</p>
+            <div class="galerie">
+                <a href="img/playback-2025/gross/001.jpg" class="galerie-bild"><img src="img/playback-2025/klein/001.jpg" alt="Benefiz-Playback-Show 2025, Foto 1" loading="lazy"></a>
+                <a href="img/playback-2025/gross/002.jpg" class="galerie-bild"><img src="img/playback-2025/klein/002.jpg" alt="Benefiz-Playback-Show 2025, Foto 2" loading="lazy"></a>
+                <a href="img/playback-2025/gross/003.jpg" class="galerie-bild"><img src="img/playback-2025/klein/003.jpg" alt="Benefiz-Playback-Show 2025, Foto 3" loading="lazy"></a>
+                <a href="img/playback-2025/gross/004.jpg" class="galerie-bild"><img src="img/playback-2025/klein/004.jpg" alt="Benefiz-Playback-Show 2025, Foto 4" loading="lazy"></a>
+                <a href="img/playback-2025/gross/005.jpg" class="galerie-bild"><img src="img/playback-2025/klein/005.jpg" alt="Benefiz-Playback-Show 2025, Foto 5" loading="lazy"></a>
+                <a href="img/playback-2025/gross/006.jpg" class="galerie-bild"><img src="img/playback-2025/klein/006.jpg" alt="Benefiz-Playback-Show 2025, Foto 6" loading="lazy"></a>
+                <a href="img/playback-2025/gross/007.jpg" class="galerie-bild"><img src="img/playback-2025/klein/007.jpg" alt="Benefiz-Playback-Show 2025, Foto 7" loading="lazy"></a>
+                <a href="img/playback-2025/gross/008.jpg" class="galerie-bild"><img src="img/playback-2025/klein/008.jpg" alt="Benefiz-Playback-Show 2025, Foto 8" loading="lazy"></a>
+                <a href="img/playback-2025/gross/009.jpg" class="galerie-bild"><img src="img/playback-2025/klein/009.jpg" alt="Benefiz-Playback-Show 2025, Foto 9" loading="lazy"></a>
+                <a href="img/playback-2025/gross/010.jpg" class="galerie-bild"><img src="img/playback-2025/klein/010.jpg" alt="Benefiz-Playback-Show 2025, Foto 10" loading="lazy"></a>
+                <a href="img/playback-2025/gross/011.jpg" class="galerie-bild"><img src="img/playback-2025/klein/011.jpg" alt="Benefiz-Playback-Show 2025, Foto 11" loading="lazy"></a>
+                <a href="img/playback-2025/gross/012.jpg" class="galerie-bild"><img src="img/playback-2025/klein/012.jpg" alt="Benefiz-Playback-Show 2025, Foto 12" loading="lazy"></a>
+                <a href="img/playback-2025/gross/013.jpg" class="galerie-bild"><img src="img/playback-2025/klein/013.jpg" alt="Benefiz-Playback-Show 2025, Foto 13" loading="lazy"></a>
+                <a href="img/playback-2025/gross/014.jpg" class="galerie-bild"><img src="img/playback-2025/klein/014.jpg" alt="Benefiz-Playback-Show 2025, Foto 14" loading="lazy"></a>
+                <a href="img/playback-2025/gross/015.jpg" class="galerie-bild"><img src="img/playback-2025/klein/015.jpg" alt="Benefiz-Playback-Show 2025, Foto 15" loading="lazy"></a>
+                <a href="img/playback-2025/gross/016.jpg" class="galerie-bild"><img src="img/playback-2025/klein/016.jpg" alt="Benefiz-Playback-Show 2025, Foto 16" loading="lazy"></a>
+                <a href="img/playback-2025/gross/017.jpg" class="galerie-bild"><img src="img/playback-2025/klein/017.jpg" alt="Benefiz-Playback-Show 2025, Foto 17" loading="lazy"></a>
+                <a href="img/playback-2025/gross/018.jpg" class="galerie-bild"><img src="img/playback-2025/klein/018.jpg" alt="Benefiz-Playback-Show 2025, Foto 18" loading="lazy"></a>
+                <a href="img/playback-2025/gross/019.jpg" class="galerie-bild"><img src="img/playback-2025/klein/019.jpg" alt="Benefiz-Playback-Show 2025, Foto 19" loading="lazy"></a>
+                <a href="img/playback-2025/gross/020.jpg" class="galerie-bild"><img src="img/playback-2025/klein/020.jpg" alt="Benefiz-Playback-Show 2025, Foto 20" loading="lazy"></a>
+                <a href="img/playback-2025/gross/021.jpg" class="galerie-bild"><img src="img/playback-2025/klein/021.jpg" alt="Benefiz-Playback-Show 2025, Foto 21" loading="lazy"></a>
+                <a href="img/playback-2025/gross/022.jpg" class="galerie-bild"><img src="img/playback-2025/klein/022.jpg" alt="Benefiz-Playback-Show 2025, Foto 22" loading="lazy"></a>
+                <a href="img/playback-2025/gross/023.jpg" class="galerie-bild"><img src="img/playback-2025/klein/023.jpg" alt="Benefiz-Playback-Show 2025, Foto 23" loading="lazy"></a>
+                <a href="img/playback-2025/gross/024.jpg" class="galerie-bild"><img src="img/playback-2025/klein/024.jpg" alt="Benefiz-Playback-Show 2025, Foto 24" loading="lazy"></a>
+                <a href="img/playback-2025/gross/025.jpg" class="galerie-bild"><img src="img/playback-2025/klein/025.jpg" alt="Benefiz-Playback-Show 2025, Foto 25" loading="lazy"></a>
+                <a href="img/playback-2025/gross/026.jpg" class="galerie-bild"><img src="img/playback-2025/klein/026.jpg" alt="Benefiz-Playback-Show 2025, Foto 26" loading="lazy"></a>
+                <a href="img/playback-2025/gross/027.jpg" class="galerie-bild"><img src="img/playback-2025/klein/027.jpg" alt="Benefiz-Playback-Show 2025, Foto 27" loading="lazy"></a>
+                <a href="img/playback-2025/gross/028.jpg" class="galerie-bild"><img src="img/playback-2025/klein/028.jpg" alt="Benefiz-Playback-Show 2025, Foto 28" loading="lazy"></a>
+                <a href="img/playback-2025/gross/029.jpg" class="galerie-bild"><img src="img/playback-2025/klein/029.jpg" alt="Benefiz-Playback-Show 2025, Foto 29" loading="lazy"></a>
+                <a href="img/playback-2025/gross/030.jpg" class="galerie-bild"><img src="img/playback-2025/klein/030.jpg" alt="Benefiz-Playback-Show 2025, Foto 30" loading="lazy"></a>
+                <a href="img/playback-2025/gross/031.jpg" class="galerie-bild"><img src="img/playback-2025/klein/031.jpg" alt="Benefiz-Playback-Show 2025, Foto 31" loading="lazy"></a>
+                <a href="img/playback-2025/gross/032.jpg" class="galerie-bild"><img src="img/playback-2025/klein/032.jpg" alt="Benefiz-Playback-Show 2025, Foto 32" loading="lazy"></a>
+                <a href="img/playback-2025/gross/033.jpg" class="galerie-bild"><img src="img/playback-2025/klein/033.jpg" alt="Benefiz-Playback-Show 2025, Foto 33" loading="lazy"></a>
+                <a href="img/playback-2025/gross/034.jpg" class="galerie-bild"><img src="img/playback-2025/klein/034.jpg" alt="Benefiz-Playback-Show 2025, Foto 34" loading="lazy"></a>
+                <a href="img/playback-2025/gross/035.jpg" class="galerie-bild"><img src="img/playback-2025/klein/035.jpg" alt="Benefiz-Playback-Show 2025, Foto 35" loading="lazy"></a>
+                <a href="img/playback-2025/gross/036.jpg" class="galerie-bild"><img src="img/playback-2025/klein/036.jpg" alt="Benefiz-Playback-Show 2025, Foto 36" loading="lazy"></a>
+                <a href="img/playback-2025/gross/037.jpg" class="galerie-bild"><img src="img/playback-2025/klein/037.jpg" alt="Benefiz-Playback-Show 2025, Foto 37" loading="lazy"></a>
+                <a href="img/playback-2025/gross/038.jpg" class="galerie-bild"><img src="img/playback-2025/klein/038.jpg" alt="Benefiz-Playback-Show 2025, Foto 38" loading="lazy"></a>
+                <a href="img/playback-2025/gross/039.jpg" class="galerie-bild"><img src="img/playback-2025/klein/039.jpg" alt="Benefiz-Playback-Show 2025, Foto 39" loading="lazy"></a>
+                <a href="img/playback-2025/gross/040.jpg" class="galerie-bild"><img src="img/playback-2025/klein/040.jpg" alt="Benefiz-Playback-Show 2025, Foto 40" loading="lazy"></a>
+                <a href="img/playback-2025/gross/041.jpg" class="galerie-bild"><img src="img/playback-2025/klein/041.jpg" alt="Benefiz-Playback-Show 2025, Foto 41" loading="lazy"></a>
+                <a href="img/playback-2025/gross/042.jpg" class="galerie-bild"><img src="img/playback-2025/klein/042.jpg" alt="Benefiz-Playback-Show 2025, Foto 42" loading="lazy"></a>
+                <a href="img/playback-2025/gross/043.jpg" class="galerie-bild"><img src="img/playback-2025/klein/043.jpg" alt="Benefiz-Playback-Show 2025, Foto 43" loading="lazy"></a>
+                <a href="img/playback-2025/gross/044.jpg" class="galerie-bild"><img src="img/playback-2025/klein/044.jpg" alt="Benefiz-Playback-Show 2025, Foto 44" loading="lazy"></a>
+                <a href="img/playback-2025/gross/045.jpg" class="galerie-bild"><img src="img/playback-2025/klein/045.jpg" alt="Benefiz-Playback-Show 2025, Foto 45" loading="lazy"></a>
+                <a href="img/playback-2025/gross/046.jpg" class="galerie-bild"><img src="img/playback-2025/klein/046.jpg" alt="Benefiz-Playback-Show 2025, Foto 46" loading="lazy"></a>
+                <a href="img/playback-2025/gross/047.jpg" class="galerie-bild"><img src="img/playback-2025/klein/047.jpg" alt="Benefiz-Playback-Show 2025, Foto 47" loading="lazy"></a>
+                <a href="img/playback-2025/gross/048.jpg" class="galerie-bild"><img src="img/playback-2025/klein/048.jpg" alt="Benefiz-Playback-Show 2025, Foto 48" loading="lazy"></a>
+                <a href="img/playback-2025/gross/049.jpg" class="galerie-bild"><img src="img/playback-2025/klein/049.jpg" alt="Benefiz-Playback-Show 2025, Foto 49" loading="lazy"></a>
+                <a href="img/playback-2025/gross/050.jpg" class="galerie-bild"><img src="img/playback-2025/klein/050.jpg" alt="Benefiz-Playback-Show 2025, Foto 50" loading="lazy"></a>
+                <a href="img/playback-2025/gross/051.jpg" class="galerie-bild"><img src="img/playback-2025/klein/051.jpg" alt="Benefiz-Playback-Show 2025, Foto 51" loading="lazy"></a>
+                <a href="img/playback-2025/gross/052.jpg" class="galerie-bild"><img src="img/playback-2025/klein/052.jpg" alt="Benefiz-Playback-Show 2025, Foto 52" loading="lazy"></a>
+                <a href="img/playback-2025/gross/053.jpg" class="galerie-bild"><img src="img/playback-2025/klein/053.jpg" alt="Benefiz-Playback-Show 2025, Foto 53" loading="lazy"></a>
+                <a href="img/playback-2025/gross/054.jpg" class="galerie-bild"><img src="img/playback-2025/klein/054.jpg" alt="Benefiz-Playback-Show 2025, Foto 54" loading="lazy"></a>
+                <a href="img/playback-2025/gross/055.jpg" class="galerie-bild"><img src="img/playback-2025/klein/055.jpg" alt="Benefiz-Playback-Show 2025, Foto 55" loading="lazy"></a>
+                <a href="img/playback-2025/gross/056.jpg" class="galerie-bild"><img src="img/playback-2025/klein/056.jpg" alt="Benefiz-Playback-Show 2025, Foto 56" loading="lazy"></a>
+                <a href="img/playback-2025/gross/057.jpg" class="galerie-bild"><img src="img/playback-2025/klein/057.jpg" alt="Benefiz-Playback-Show 2025, Foto 57" loading="lazy"></a>
+                <a href="img/playback-2025/gross/058.jpg" class="galerie-bild"><img src="img/playback-2025/klein/058.jpg" alt="Benefiz-Playback-Show 2025, Foto 58" loading="lazy"></a>
+                <a href="img/playback-2025/gross/059.jpg" class="galerie-bild"><img src="img/playback-2025/klein/059.jpg" alt="Benefiz-Playback-Show 2025, Foto 59" loading="lazy"></a>
+                <a href="img/playback-2025/gross/060.jpg" class="galerie-bild"><img src="img/playback-2025/klein/060.jpg" alt="Benefiz-Playback-Show 2025, Foto 60" loading="lazy"></a>
+                <a href="img/playback-2025/gross/061.jpg" class="galerie-bild"><img src="img/playback-2025/klein/061.jpg" alt="Benefiz-Playback-Show 2025, Foto 61" loading="lazy"></a>
+            </div>
         </section>
+
+        <div class="lightbox" id="lightbox" hidden>
+            <button class="lb-schliessen" type="button" aria-label="Schließen">✕</button>
+            <button class="lb-pfeil lb-zurueck" type="button" aria-label="Vorheriges Bild">‹</button>
+            <img id="lb-bild" alt="">
+            <button class="lb-pfeil lb-weiter" type="button" aria-label="Nächstes Bild">›</button>
+            <p class="lb-zaehler" id="lb-zaehler"></p>
+        </div>
 
         <section class="karten" id="kontakt">
             <h2>📞 Kontakt</h2>
@@ -265,6 +403,58 @@
     <footer>
         <p>&copy; 2026 Murfelder Theatermacher | Playback-Show 2025 | Straß in der Steiermark</p>
     </footer>
+
+    <script>
+        (function () {
+            const links = Array.from(document.querySelectorAll('.galerie-bild'));
+            const box = document.getElementById('lightbox');
+            const bild = document.getElementById('lb-bild');
+            const zaehler = document.getElementById('lb-zaehler');
+            let aktuell = 0;
+            let startX = null;
+
+            function zeige(i) {
+                aktuell = (i + links.length) % links.length;
+                bild.src = links[aktuell].href;
+                bild.alt = links[aktuell].querySelector('img').alt;
+                zaehler.textContent = (aktuell + 1) + ' / ' + links.length;
+                box.hidden = false;
+                document.body.style.overflow = 'hidden';
+            }
+
+            function schliessen() {
+                box.hidden = true;
+                document.body.style.overflow = '';
+            }
+
+            links.forEach(function (a, i) {
+                a.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    zeige(i);
+                });
+            });
+
+            box.querySelector('.lb-schliessen').addEventListener('click', schliessen);
+            box.querySelector('.lb-zurueck').addEventListener('click', function () { zeige(aktuell - 1); });
+            box.querySelector('.lb-weiter').addEventListener('click', function () { zeige(aktuell + 1); });
+            box.addEventListener('click', function (e) { if (e.target === box) schliessen(); });
+
+            document.addEventListener('keydown', function (e) {
+                if (box.hidden) return;
+                if (e.key === 'Escape') schliessen();
+                if (e.key === 'ArrowLeft') zeige(aktuell - 1);
+                if (e.key === 'ArrowRight') zeige(aktuell + 1);
+            });
+
+            box.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; });
+            box.addEventListener('touchend', function (e) {
+                if (startX === null) return;
+                const dx = e.changedTouches[0].clientX - startX;
+                if (Math.abs(dx) > 50) zeige(aktuell + (dx < 0 ? 1 : -1));
+                startX = null;
+            });
+        })();
+    </script>
 
 </body>
 
