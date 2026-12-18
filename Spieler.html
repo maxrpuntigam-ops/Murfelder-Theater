@@ -3,558 +3,131 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ensemble | Pension Schöller 2026 | Murfelder Theatermacher</title>
+    <meta name="description" content="Das Ensemble der Murfelder Theatermacher 2026: alle Figuren und Darsteller von Pension Schöller.">
     <link rel="icon" type="image/png" href="img/theater-masken.png">
     <meta property="og:image" content="img/theater-masken.png">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ensemble & Figuren | Pension Schöller | Murfelder Theatermacher</title>
-    <meta name="description"
-        content="Das Ensemble der Murfelder Theatermacher 2026: Alle Figuren, Darsteller und Charakterbeschreibungen zum Stück Pension Schöller.">
-
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap');
-
-        body {
-            font-family: "Segoe UI", Arial, sans-serif;
-            margin: 0;
-            background-color: #f3f3f3;
-            color: #333;
-            line-height: 1.6;
-        }
-
-        header {
-            background: linear-gradient(135deg, #7b1e1e, #a82828);
-            color: white;
-            padding: 40px 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            margin: 10px 0;
-            font-size: 2.5em;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-            font-family: "Britanic bold", serif;
-        }
-
-        header img {
-            max-width: 100%;
-            width: 600px;
-            border-radius: 10px;
-            margin-bottom: 20px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-        }
-
-        section {
-            background-color: white;
-            margin: 30px auto;
-            padding: 25px;
-            max-width: 900px;
-            border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-        }
-
-        h2 {
-            color: #7b1e1e;
-            margin-top: 0;
-            border-bottom: 2px solid #fbeaea;
-            padding-bottom: 5px;
-        }
-
-        /* ── Ensemble Grid ── */
-        .ensemble-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-            gap: 24px;
-            margin-top: 20px;
-        }
-
-        .figur-karte {
-            background: #fff;
-            border-radius: 10px;
-            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
-            overflow: hidden;
-            transition: transform 0.2s, box-shadow 0.2s;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .figur-karte:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 8px 22px rgba(123, 30, 30, 0.15);
-        }
-
-        .figur-foto {
-            width: 100%;
-            aspect-ratio: 3 / 4;
-            object-fit: cover;
-            object-position: top center;
-            background: #f0e0e0;
-            display: block;
-        }
-
-        /* Placeholder wenn kein Foto vorhanden */
-        .figur-foto-placeholder {
-            width: 100%;
-            aspect-ratio: 3 / 4;
-            background: linear-gradient(135deg, #fbeaea, #e8c4c4);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 4em;
-        }
-
-        .figur-info {
-            padding: 16px;
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .figur-name {
-            font-size: 1.1em;
-            font-weight: bold;
-            color: #7b1e1e;
-            margin: 0 0 2px 0;
-        }
-
-        .figur-rolle {
-            font-size: 0.85em;
-            color: #999;
-            font-style: italic;
-            margin: 0 0 10px 0;
-            border-bottom: 1px solid #f0e0e0;
-            padding-bottom: 8px;
-        }
-
-        .figur-beschreibung {
-            font-size: 0.9em;
-            color: #555;
-            margin: 0;
-            flex: 1;
-        }
-
-        /* ── Highlight (gleich wie Hauptseite) ── */
-        .highlight {
-            background-color: #fbeaea;
-            border-left: 6px solid #7b1e1e;
-        }
-
-        /* ── Navigation zurück ── */
-        .nav-zurueck {
-            max-width: 900px;
-            margin: 20px auto 0;
-            padding: 0 10px;
-        }
-
-        .nav-zurueck a {
-            color: #7b1e1e;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 0.95em;
-        }
-
-        .nav-zurueck a:hover {
-            text-decoration: underline;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #7b1e1e;
-            color: white;
-            margin-top: 40px;
-        }
-
-        a {
-            color: #7b1e1e;
-        }
-
-        @media (max-width: 500px) {
-            .ensemble-grid {
-                grid-template-columns: 1fr 1fr;
-                gap: 14px;
-            }
-
-            header h1 {
-                font-size: 1.7em;
-            }
-        }
-
-        /* ── Modal ── */
-        .modal-overlay {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.7);
-            z-index: 1000;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-        }
-
-        .modal-overlay.aktiv {
-            display: flex;
-        }
-
-        .modal {
-            background: white;
-            border-radius: 14px;
-            max-width: 420px;
-            width: 100%;
-            overflow: hidden;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
-            animation: modal-ein 0.25s ease;
-            max-height: 90vh;
-            overflow-y: auto;
-        }
-
-        @keyframes modal-ein {
-            from {
-                transform: scale(0.9);
-                opacity: 0;
-            }
-
-            to {
-                transform: scale(1);
-                opacity: 1;
-            }
-        }
-
-        .modal-foto {
-            width: 100%;
-            aspect-ratio: 3 / 4;
-            object-fit: cover;
-            object-position: top center;
-            display: block;
-        }
-
-        .modal-foto-placeholder {
-            width: 100%;
-            aspect-ratio: 3 / 4;
-            background: linear-gradient(135deg, #fbeaea, #e8c4c4);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 6em;
-        }
-
-        .modal-body {
-            padding: 24px 24px 0;
-        }
-
-        .modal-name {
-            font-size: 1.6em;
-            font-weight: bold;
-            color: #7b1e1e;
-            margin: 0 0 4px 0;
-        }
-
-        .modal-rolle {
-            font-size: 1em;
-            color: #999;
-            font-style: italic;
-            margin: 0 0 14px 0;
-            padding-bottom: 14px;
-            border-bottom: 2px solid #fbeaea;
-        }
-
-        .modal-beschreibung {
-            font-size: 1em;
-            color: #444;
-            margin: 0;
-            line-height: 1.7;
-        }
-
-        .modal-schliessen {
-            display: block;
-            margin: 20px 24px 24px;
-            padding: 11px;
-            background: #7b1e1e;
-            color: white;
-            border: none;
-            border-radius: 6px;
-            font-size: 1em;
-            cursor: pointer;
-            width: calc(100% - 48px);
-            font-weight: bold;
-        }
-
-        .modal-schliessen:hover {
-            background: #a82828;
-        }
-
-        .figur-karte {
-            cursor: pointer;
-        }
-    </style>
-    <link rel="stylesheet" href="site-nav.css">
+    <link rel="stylesheet" href="site.css">
 </head>
 
 <body>
 
-    <nav class="site-nav" aria-label="Hauptmenü">
-        <ul>
-            <li><a href="pension-schoeller.html">Start</a></li>
-            <li class="hat-untermenue">
-                <button class="menu-toggle" type="button" aria-haspopup="true"
-                    onclick="this.parentElement.classList.toggle('offen')">Produktionen ▾</button>
-                <div class="untermenue">
-                    <a href="playback-2027.html">🎤 Benefiz-Playback-Show 2027<small>Unser nächster Auftritt</small></a>
-                    <a href="pension-schoeller.html">🎭 Pension Schöller 2026<small>Theaterstück · Rückblick</small></a>
-                    <a href="playback-2025.html">🎤 Benefiz-Playback-Show 2025<small>Rückblick</small></a>
-                </div>
-            </li>
-            <li><a href="Geschichte.html">Geschichte</a></li>
-            <li><a href="index.html#kontakt">Kontakt</a></li>
-        </ul>
-    </nav>
-    <div class="archiv-hinweis">
-        📁 Archiv: „Pension Schöller" wurde im Mai 2026 gespielt. Hier geht's zu unserem nächsten Auftritt:
-        <a href="playback-2027.html">Benefiz-Playback-Show 2027</a>
-    </div>
-
-    <header>
-        <img src="https://cdn.citiesapps.com/images/eyJidWNrZXQiOiJhcHBsaWNhdGlvbi1wcm9kLXBhZ2VzLWJ1Y2tldCIsImtleSI6ImViOWM2MzMxMDA0Y2MwNWM2YWFjZTc0Ni9pbWFnZXMvYmFubmVyLzE3MzEzMjA1MDkyODBfMjcyOTAxODQyXzQ3OTU4MzIyMDE3NzI5OV80MTg3NjU3MzkwMDI1NjQ4MzM0X24ucG5nIiwiZWRpdHMiOnsiY3JvcCI6eyJ3aWR0aCI6MTc1NCwiaGVpZ2h0Ijo3NTIsInRvcCI6MTU2LCJsZWZ0IjowfSwicm90YXRlIjowLCJyZXNpemUiOnsiZml0IjoiY292ZXIiLCJoZWlnaHQiOjU2Miwid2lkdGgiOjEzMTIsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZX19fQ=="
-            alt="Pension Schöller - Murfelder Theatermacher">
-        <h1>🎭 Ensemble & Figuren 🎭</h1>
-    </header>
-
-    <main>
-
-        <div class="nav-zurueck">
-            <a href="pension-schoeller.html">← Zurück zum Programm</a>
+    <header class="top">
+        <div class="top-inner">
+            <a class="logo" href="index.html"><img src="img/theater-masken.png" alt="">
+                <span>Murfelder Theatermacher<small>Theater aus Straß</small></span></a>
         </div>
+        <nav class="menu" aria-label="Hauptmenü"><a href="index.html">Start</a><a href="playback-2027.html">Playback-Show 2027</a><a href="pension-schoeller.html" class="aktiv">Pension Schöller 2026</a><a href="playback-2025.html">Playback-Show 2025</a><a href="Geschichte.html">Verein</a><a href="index.html#kontakt">Kontakt</a></nav>
+    </header>
+    <script>
+        (function () {
+            const m = document.querySelector('.menu'), a = m.querySelector('.aktiv');
+            if (a && m.scrollWidth > m.clientWidth) m.scrollLeft = a.offsetLeft - (m.clientWidth - a.offsetWidth) / 2;
+        })();
+    </script>
 
-        <section id="intro">
-            <h2>🎭 Das Ensemble 2026</h2>
-            <p>
-                Lernen Sie die Figuren und Darsteller kennen, die die Komödie
-                <strong>„Pension Schöller"</strong> bei den <strong>Murfelder Theatermachern</strong>
-                zum Leben erwecken – voller Witz, Charme und Spielfreude!
-            </p>
-            <p>Regie: Herwig Brucker</p>
-        </section>
+    <section class="hero klein verlauf">
+        <div class="hero-inhalt">
+            <div class="crumb"><a href="index.html#produktionen">Produktionen</a> › <b>Pension Schöller</b></div>
+            <div class="kicker">Theaterstück · Mai 2026 · Heinz-Neubauer-Kultursaal</div>
+            <h1>Pension Schöller</h1>
+            <p>Ein reicher Fabrikant, ein verrückter Neffe und eine Pension voller schräger Gäste.</p>
+        </div>
+    </section>
+    <nav class="tabs" aria-label="Pension Schöller"><a href="pension-schoeller.html">Übersicht</a><a href="Stueck.html">Das Stück</a><a href="Spieler.html" class="aktiv">Ensemble</a></nav>
 
-        <section class="highlight" id="ensemble">
-            <h2>👥 Figuren & Darsteller</h2>
-
-            <div class="ensemble-grid">
-
-                <!-- Karte 1 – Hermann Haas -->
-                <div class="figur-karte">
-                    <img src="img/Hasi.jpg" alt="Hermann Haas" class="figur-foto"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <div class="figur-foto-placeholder" style="display:none;">🎭</div>
-                    <div class="figur-info">
-                        <p class="figur-name">Hermann Haas</p>
-                        <p class="figur-rolle">Figur: Edmund Gallenschlegel</p>
-                        <p class="figur-beschreibung">Fabrikant in Ruhestand</p>
-                    </div>
-                </div>
-
-                <!-- Karte 2 – Markus -->
-                <div class="figur-karte">
-                    <img src="img/Markus.jpg" alt="Markus Kicker" class="figur-foto"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <div class="figur-foto-placeholder" style="display:none;">🎭</div>
-                    <div class="figur-info">
-                        <p class="figur-name">Markus Kicker</p>
-                        <p class="figur-rolle">Figur: Willhelm Gallenschlegel</p>
-                        <p class="figur-beschreibung">Neffe von Edmund</p>
-                    </div>
-                </div>
-
-                <!-- Karte 3 – Carmen Klapsch -->
-                <div class="figur-karte">
-                    <img src="img/Carmen.jpg" alt="Carmen Klapsch" class="figur-foto"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <div class="figur-foto-placeholder" style="display:none;">🎭</div>
-                    <div class="figur-info">
-                        <p class="figur-name">Carmen Klapsch</p>
-                        <p class="figur-rolle">Figur: Susanne Spindler</p>
-                        <p class="figur-beschreibung">Witwe und Edmunds Schwester</p>
-                    </div>
-                </div>
-
-                <!-- Karte 4 – Nicole Puntigam -->
-                <div class="figur-karte">
-                    <img src="img/Nicole.jpg" alt="Nicole Puntigam" class="figur-foto"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <div class="figur-foto-placeholder" style="display:none;">🎭</div>
-                    <div class="figur-info">
-                        <p class="figur-name">Nicole Puntigam</p>
-                        <p class="figur-rolle">Figur: Claudia Spindler</p>
-                        <p class="figur-beschreibung">Susannes Tochter</p>
-                    </div>
-                </div>
-
-                <!-- Karte 5 – Hannes Schreiner -->
-                <div class="figur-karte">
-                    <img src="img/Hannes.jpg" alt="Hannes Schreiner" class="figur-foto"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <div class="figur-foto-placeholder" style="display:none;">🎭</div>
-                    <div class="figur-info">
-                        <p class="figur-name">Hannes Schreiner</p>
-                        <p class="figur-rolle">Figur: Heinz Heller</p>
-                        <p class="figur-beschreibung">Freund von Willhelm</p>
-                    </div>
-                </div>
-
-                <!-- Karte 6 – Maximilian Puntigam -->
-                <div class="figur-karte">
-                    <img src="img/Max.jpg" alt="Maximilian Puntigam" class="figur-foto"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <div class="figur-foto-placeholder" style="display:none;">🎭</div>
-                    <div class="figur-info">
-                        <p class="figur-name">Maximilian Puntigam</p>
-                        <p class="figur-rolle">Figur: Mario Silansky</p>
-                        <p class="figur-beschreibung">Oberhaupt einer Sekte</p>
-                    </div>
-                </div>
-
-                <!-- Karte 7 – Tanja -->
-                <div class="figur-karte">
-                    <img src="img/Tanja.jpg" alt="Tanja Brucker" class="figur-foto"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <div class="figur-foto-placeholder" style="display:none;">🎭</div>
-                    <div class="figur-info">
-                        <p class="figur-name">Tanja Brucker</p>
-                        <p class="figur-rolle">Figur: Karoline Kadletz</p>
-                        <p class="figur-beschreibung">Journalistin</p>
-                    </div>
-                </div>
-
-                <!-- Karte 8 – Michael Hadler -->
-                <div class="figur-karte">
-                    <img src="img/Michi.jpg" alt="Michael Hadler" class="figur-foto"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <div class="figur-foto-placeholder" style="display:none;">🎭</div>
-                    <div class="figur-info">
-                        <p class="figur-name">Michael Hadler</p>
-                        <p class="figur-rolle">Figur: Heinrich Schöller</p>
-                        <p class="figur-beschreibung">Pensionsinhaber</p>
-                    </div>
-                </div>
-
-                <!-- Karte 9 – Mabel Altmann -->
-                <div class="figur-karte">
-                    <img src="img/Mabel.jpg" alt="Mabel Altmann" class="figur-foto"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <div class="figur-foto-placeholder" style="display:none;">🎭</div>
-                    <div class="figur-info">
-                        <p class="figur-name">Mabel Altmann</p>
-                        <p class="figur-rolle">Figur: Ludmilla Schöller</p>
-                        <p class="figur-beschreibung">Heinrichs Frau</p>
-                    </div>
-                </div>
-
-                <!-- Karte 10 – Veronika Puntigam -->
-                <div class="figur-karte">
-                    <img src="img/Veronika.jpg" alt="Veronika Puntigam" class="figur-foto"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <div class="figur-foto-placeholder" style="display:none;">🎭</div>
-                    <div class="figur-info">
-                        <p class="figur-name">Veronika Puntigam</p>
-                        <p class="figur-rolle">Figur: Liliane Schöller</p>
-                        <p class="figur-beschreibung">Heinrichs Schwester</p>
-                    </div>
-                </div>
-
-                <!-- Karte 11 – Herwig -->
-                <div class="figur-karte">
-                    <img src="img/Herwig.jpg" alt="Herwig Brucker" class="figur-foto"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <div class="figur-foto-placeholder" style="display:none;">🎭</div>
-                    <div class="figur-info">
-                        <p class="figur-name">Herwig Brucker</p>
-                        <p class="figur-rolle">Figur: Ludwig Graf</p>
-                        <p class="figur-beschreibung">Hofrat außer Dienst</p>
-                    </div>
-                </div>
-
-                <!-- Karte 12 – Melanie -->
-                <div class="figur-karte">
-                    <img src="img/Melanie.jpg" alt="Melanie" class="figur-foto"
-                        onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-                    <div class="figur-foto-placeholder" style="display:none;">🎭</div>
-                    <div class="figur-info">
-                        <p class="figur-name">Melanie Fink</p>
-                        <p class="figur-rolle">Figur: Liselotte Schöller</p>
-                        <p class="figur-beschreibung">Heinrichs & Ludmillas Tochter</p>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <section id="zurück-zum-programm" style="text-align:center;">
-            <h2>📅 Alle Termine im Überblick</h2>
-            <p>Noch keine Karten? Jetzt Plätze sichern!</p>
-            <a href="pension-schoeller.html"
-                style="display:inline-block;margin-top:10px;padding:12px 25px;background-color:#7b1e1e;color:white;text-decoration:none;border-radius:5px;font-weight:bold;">
-                🎟️ Zum Programm & Reservierung
-            </a>
-        </section>
-
-    </main>
+    <section class="wrap">
+        <div class="kicker rot">Ensemble 2026</div>
+        <h2>Figuren &amp; Darsteller</h2>
+        <p style="margin:-10px 0 34px">Regie: <b>Herwig Brucker</b> · Zum Vergrößern einfach auf eine Person tippen.</p>
+        <div class="ensemble alle">
+                <button class="person" type="button" data-foto="img/Hasi.jpg" data-name="Hermann Haas" data-rolle="Edmund Gallenschlegel" data-text="Fabrikant in Ruhestand">
+                    <div class="rund" style="background-image:url(img/Hasi.jpg)"></div>
+                    <b>Hermann Haas</b><small>Edmund Gallenschlegel</small><em>Fabrikant in Ruhestand</em>
+                </button>
+                <button class="person" type="button" data-foto="img/Markus.jpg" data-name="Markus Kicker" data-rolle="Willhelm Gallenschlegel" data-text="Neffe von Edmund">
+                    <div class="rund" style="background-image:url(img/Markus.jpg)"></div>
+                    <b>Markus Kicker</b><small>Willhelm Gallenschlegel</small><em>Neffe von Edmund</em>
+                </button>
+                <button class="person" type="button" data-foto="img/Carmen.jpg" data-name="Carmen Klapsch" data-rolle="Susanne Spindler" data-text="Witwe und Edmunds Schwester">
+                    <div class="rund" style="background-image:url(img/Carmen.jpg)"></div>
+                    <b>Carmen Klapsch</b><small>Susanne Spindler</small><em>Witwe und Edmunds Schwester</em>
+                </button>
+                <button class="person" type="button" data-foto="img/Nicole.jpg" data-name="Nicole Puntigam" data-rolle="Claudia Spindler" data-text="Susannes Tochter">
+                    <div class="rund" style="background-image:url(img/Nicole.jpg)"></div>
+                    <b>Nicole Puntigam</b><small>Claudia Spindler</small><em>Susannes Tochter</em>
+                </button>
+                <button class="person" type="button" data-foto="img/Hannes.jpg" data-name="Hannes Schreiner" data-rolle="Heinz Heller" data-text="Freund von Willhelm">
+                    <div class="rund" style="background-image:url(img/Hannes.jpg)"></div>
+                    <b>Hannes Schreiner</b><small>Heinz Heller</small><em>Freund von Willhelm</em>
+                </button>
+                <button class="person" type="button" data-foto="img/Max.jpg" data-name="Maximilian Puntigam" data-rolle="Mario Silansky" data-text="Oberhaupt einer Sekte">
+                    <div class="rund" style="background-image:url(img/Max.jpg)"></div>
+                    <b>Maximilian Puntigam</b><small>Mario Silansky</small><em>Oberhaupt einer Sekte</em>
+                </button>
+                <button class="person" type="button" data-foto="img/Tanja.jpg" data-name="Tanja Brucker" data-rolle="Karoline Kadletz" data-text="Journalistin">
+                    <div class="rund" style="background-image:url(img/Tanja.jpg)"></div>
+                    <b>Tanja Brucker</b><small>Karoline Kadletz</small><em>Journalistin</em>
+                </button>
+                <button class="person" type="button" data-foto="img/Michi.jpg" data-name="Michael Hadler" data-rolle="Heinrich Schöller" data-text="Pensionsinhaber">
+                    <div class="rund" style="background-image:url(img/Michi.jpg)"></div>
+                    <b>Michael Hadler</b><small>Heinrich Schöller</small><em>Pensionsinhaber</em>
+                </button>
+                <button class="person" type="button" data-foto="img/Mabel.jpg" data-name="Mabel Altmann" data-rolle="Ludmilla Schöller" data-text="Heinrichs Frau">
+                    <div class="rund" style="background-image:url(img/Mabel.jpg)"></div>
+                    <b>Mabel Altmann</b><small>Ludmilla Schöller</small><em>Heinrichs Frau</em>
+                </button>
+                <button class="person" type="button" data-foto="img/Veronika.jpg" data-name="Veronika Puntigam" data-rolle="Liliane Schöller" data-text="Heinrichs Schwester">
+                    <div class="rund" style="background-image:url(img/Veronika.jpg)"></div>
+                    <b>Veronika Puntigam</b><small>Liliane Schöller</small><em>Heinrichs Schwester</em>
+                </button>
+                <button class="person" type="button" data-foto="img/Herwig.jpg" data-name="Herwig Brucker" data-rolle="Ludwig Graf" data-text="Hofrat außer Dienst">
+                    <div class="rund" style="background-image:url(img/Herwig.jpg)"></div>
+                    <b>Herwig Brucker</b><small>Ludwig Graf</small><em>Hofrat außer Dienst</em>
+                </button>
+                <button class="person" type="button" data-foto="img/Melanie.jpg" data-name="Melanie Fink" data-rolle="Liselotte Schöller" data-text="Heinrichs & Ludmillas Tochter">
+                    <div class="rund" style="background-image:url(img/Melanie.jpg)"></div>
+                    <b>Melanie Fink</b><small>Liselotte Schöller</small><em>Heinrichs & Ludmillas Tochter</em>
+                </button>
+        </div>
+    </section>
 
     <footer>
-        <p>&copy; 2026 Murfelder Theatermacher | Ensemble & Figuren | Straß in der Steiermark</p>
+        <div><b>Murfelder Theatermacher</b> · Straß in der Steiermark</div>
+        <div><a href="tel:+4367763087004">📞 0677 630 870 04</a> (10–12 Uhr)</div>
     </footer>
 
-    <!-- Modal -->
-    <div class="modal-overlay" id="modal" onclick="modalSchliessen(event)">
-        <div class="modal">
-            <img id="modal-foto" class="modal-foto" src="" alt="">
-            <div id="modal-foto-placeholder" class="modal-foto-placeholder" style="display:none;">🎭</div>
-            <div class="modal-body">
-                <p class="modal-name" id="modal-name"></p>
-                <p class="modal-rolle" id="modal-rolle"></p>
-                <p class="modal-beschreibung" id="modal-beschreibung"></p>
+    <div class="overlay" id="popup" hidden>
+        <button class="lb-schliessen" type="button" aria-label="Schließen">✕</button>
+        <div class="popup">
+            <img id="pp-foto" alt="">
+            <div class="inhalt">
+                <h3 id="pp-name"></h3>
+                <p class="rolle" id="pp-rolle"></p>
+                <p id="pp-text"></p>
             </div>
-            <button class="modal-schliessen" onclick="document.getElementById('modal').classList.remove('aktiv')">
-                ✕ Schließen
-            </button>
         </div>
     </div>
 
     <script>
-        document.querySelectorAll('.figur-karte').forEach(karte => {
-            karte.addEventListener('click', () => {
-                const img = karte.querySelector('.figur-foto');
-                const name = karte.querySelector('.figur-name').textContent;
-                const rolle = karte.querySelector('.figur-rolle').textContent;
-                const beschreibung = karte.querySelector('.figur-beschreibung').textContent;
-
-                const modalFoto = document.getElementById('modal-foto');
-                const modalPlaceholder = document.getElementById('modal-foto-placeholder');
-
-                if (img && img.style.display !== 'none') {
-                    modalFoto.src = img.src;
-                    modalFoto.alt = img.alt;
-                    modalFoto.style.display = 'block';
-                    modalPlaceholder.style.display = 'none';
-                } else {
-                    modalFoto.style.display = 'none';
-                    modalPlaceholder.style.display = 'flex';
-                }
-
-                document.getElementById('modal-name').textContent = name;
-                document.getElementById('modal-rolle').textContent = rolle;
-                document.getElementById('modal-beschreibung').textContent = beschreibung;
-
-                document.getElementById('modal').classList.add('aktiv');
+        (function () {
+            const box = document.getElementById('popup');
+            function zu() { box.hidden = true; }
+            document.querySelectorAll('.person').forEach(function (p) {
+                p.addEventListener('click', function () {
+                    document.getElementById('pp-foto').src = p.dataset.foto;
+                    document.getElementById('pp-foto').alt = p.dataset.name;
+                    document.getElementById('pp-name').textContent = p.dataset.name;
+                    document.getElementById('pp-rolle').textContent = 'Figur: ' + p.dataset.rolle;
+                    document.getElementById('pp-text').textContent = p.dataset.text;
+                    box.hidden = false;
+                });
             });
-        });
-
-        function modalSchliessen(event) {
-            if (event.target === document.getElementById('modal')) {
-                document.getElementById('modal').classList.remove('aktiv');
-            }
-        }
-
-        document.addEventListener('keydown', e => {
-            if (e.key === 'Escape') document.getElementById('modal').classList.remove('aktiv');
-        });
+            box.querySelector('.lb-schliessen').addEventListener('click', zu);
+            box.addEventListener('click', function (e) { if (e.target === box) zu(); });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape') zu(); });
+        })();
     </script>
 
 </body>

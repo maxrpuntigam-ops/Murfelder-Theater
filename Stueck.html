@@ -1,143 +1,46 @@
 <!DOCTYPE html>
 <html lang="de">
+
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" type="image/png" href="img/theater-masken.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Über das Stück | Pension Schöller | Murfelder Theatermacher</title>
-    <meta name="description" content="Stückbeschreibung: Pension Schöller – die zeitlose Komödie der Murfelder Theatermacher 2026.">
-    <style>
-        body {
-            font-family: "Segoe UI", Arial, sans-serif;
-            margin: 0;
-            background-color: #f3f3f3;
-            color: #333;
-            line-height: 1.7;
-        }
-        header {
-            background: linear-gradient(135deg, #7b1e1e, #a82828);
-            color: white;
-            padding: 40px 20px;
-            text-align: center;
-        }
-        header h1 {
-            margin: 10px 0;
-            font-size: 2.2em;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
-        }
-        header p {
-            font-size: 1.1em;
-            opacity: 0.9;
-            margin: 0;
-        }
-        section {
-            background-color: white;
-            margin: 30px auto;
-            padding: 30px;
-            max-width: 900px;
-            border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-        }
-        h2 {
-            color: #7b1e1e;
-            margin-top: 0;
-            border-bottom: 2px solid #fbeaea;
-            padding-bottom: 5px;
-        }
-        .zitat {
-            background: #fbeaea;
-            border-left: 6px solid #7b1e1e;
-            border-radius: 6px;
-            padding: 20px 25px;
-            font-size: 1.15em;
-            font-style: italic;
-            color: #5a1010;
-            margin: 20px 0;
-        }
-        .fakten {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-            margin-top: 15px;
-        }
-        .fakt {
-            background: #f9f0f0;
-            border-radius: 8px;
-            padding: 14px 20px;
-            flex: 1;
-            min-width: 160px;
-            text-align: center;
-        }
-        .fakt strong {
-            display: block;
-            color: #7b1e1e;
-            font-size: 1.05em;
-            margin-bottom: 3px;
-        }
-        .cta-button {
-            display: inline-block;
-            margin-top: 15px;
-            padding: 12px 25px;
-            background-color: #7b1e1e;
-            color: white !important;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-        }
-        .nav-zurueck {
-            max-width: 900px;
-            margin: 20px auto 0;
-            padding: 0 10px;
-        }
-        a { color: #7b1e1e; }
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #7b1e1e;
-            color: white;
-            margin-top: 40px;
-        }
-    </style>
-    <link rel="stylesheet" href="site-nav.css">
+    <title>Das Stück | Pension Schöller 2026 | Murfelder Theatermacher</title>
+    <meta name="description" content="Pension Schöller – worum es in der Komödie geht, die die Murfelder Theatermacher 2026 gespielt haben.">
+    <link rel="icon" type="image/png" href="img/theater-masken.png">
+    <meta property="og:image" content="img/theater-masken.png">
+    <link rel="stylesheet" href="site.css">
 </head>
+
 <body>
 
-    <nav class="site-nav" aria-label="Hauptmenü">
-        <ul>
-            <li><a href="pension-schoeller.html">Start</a></li>
-            <li class="hat-untermenue">
-                <button class="menu-toggle" type="button" aria-haspopup="true"
-                    onclick="this.parentElement.classList.toggle('offen')">Produktionen ▾</button>
-                <div class="untermenue">
-                    <a href="playback-2027.html">🎤 Benefiz-Playback-Show 2027<small>Unser nächster Auftritt</small></a>
-                    <a href="pension-schoeller.html">🎭 Pension Schöller 2026<small>Theaterstück · Rückblick</small></a>
-                    <a href="playback-2025.html">🎤 Benefiz-Playback-Show 2025<small>Rückblick</small></a>
-                </div>
-            </li>
-            <li><a href="Geschichte.html">Geschichte</a></li>
-            <li><a href="index.html#kontakt">Kontakt</a></li>
-        </ul>
-    </nav>
-    <div class="archiv-hinweis">
-        📁 Archiv: „Pension Schöller" wurde im Mai 2026 gespielt. Hier geht's zu unserem nächsten Auftritt:
-        <a href="playback-2027.html">Benefiz-Playback-Show 2027</a>
-    </div>
-
-<header>
-    <p>Murfelder Theatermacher präsentieren:</p>
-    <h1>🎭 Pension Schöller</h1>
-</header>
-
-<main>
-    <div class="nav-zurueck">
-        <a href="pension-schoeller.html">← Zurück zum Programm</a>
-    </div>
-
-    <section>
-        <h2>📖 Worum geht es?</h2>
-        <div class="zitat">
-            „Ein reicher Fabrikant, ein verrückter Neffe und eine Pension voller schräger Gäste – das Chaos ist vorprogrammiert!"
+    <header class="top">
+        <div class="top-inner">
+            <a class="logo" href="index.html"><img src="img/theater-masken.png" alt="">
+                <span>Murfelder Theatermacher<small>Theater aus Straß</small></span></a>
         </div>
+        <nav class="menu" aria-label="Hauptmenü"><a href="index.html">Start</a><a href="playback-2027.html">Playback-Show 2027</a><a href="pension-schoeller.html" class="aktiv">Pension Schöller 2026</a><a href="playback-2025.html">Playback-Show 2025</a><a href="Geschichte.html">Verein</a><a href="index.html#kontakt">Kontakt</a></nav>
+    </header>
+    <script>
+        (function () {
+            const m = document.querySelector('.menu'), a = m.querySelector('.aktiv');
+            if (a && m.scrollWidth > m.clientWidth) m.scrollLeft = a.offsetLeft - (m.clientWidth - a.offsetWidth) / 2;
+        })();
+    </script>
+
+    <section class="hero klein verlauf">
+        <div class="hero-inhalt">
+            <div class="crumb"><a href="index.html#produktionen">Produktionen</a> › <b>Pension Schöller</b></div>
+            <div class="kicker">Theaterstück · Mai 2026 · Heinz-Neubauer-Kultursaal</div>
+            <h1>Pension Schöller</h1>
+            <p>Ein reicher Fabrikant, ein verrückter Neffe und eine Pension voller schräger Gäste.</p>
+        </div>
+    </section>
+    <nav class="tabs" aria-label="Pension Schöller"><a href="pension-schoeller.html">Übersicht</a><a href="Stueck.html" class="aktiv">Das Stück</a><a href="Spieler.html">Ensemble</a></nav>
+
+    <section class="wrap eng text">
+        <div class="kicker rot">Das Stück</div>
+        <h2>Worum geht es?</h2>
+        <div class="zitat">„Ein reicher Fabrikant, ein verrückter Neffe und eine Pension voller schräger Gäste – das Chaos ist vorprogrammiert!"</div>
         <p>
             <strong>Pension Schöller</strong> ist eine der bekanntesten und beliebtesten deutschsprachigen Komödien überhaupt.
             Der wohlhabende Fabrikant <em>Edmund Gallenschlegel</em> langweilt sich in seinem Alltag und möchte endlich
@@ -147,57 +50,33 @@
         <p>
             Was folgt, ist ein turbulentes Verwechslungsspiel voller skurriler Figuren, herrlicher Missverständnisse und
             umwerfender Komik. Wenn die echten Bewohner der Pension schließlich bei Edmunds Familie auftauchen, ist das
-            heilloses Chaos perfekt.
+            heillose Chaos perfekt.
         </p>
-    </section>
 
-    <section>
-        <h2>📋 Auf einen Blick</h2>
-        <div class="fakten">
-            <div class="fakt">
-                <strong>Genre</strong>
-                Schwank / Komödie
-            </div>
-            <div class="fakt">
-                <strong>Autoren</strong>
-                Wilhelm Jacoby &amp; Carl Laufs
-            </div>
-            <div class="fakt">
-                <strong>Uraufführung</strong>
-                1890 in Berlin
-            </div>
-            <div class="fakt">
-                <strong>Dauer</strong>
-                ca. 2,5 Stunden<br><small>(mit Pause)</small>
-            </div>
-            <div class="fakt">
-                <strong>Sprache</strong>
-                Deutsch
-            </div>
-        </div>
-    </section>
-
-    <section>
-        <h2>Was macht das Stück so besonders?</h2>
+        <h2 style="margin-top:50px">Was macht das Stück so besonders?</h2>
         <p>
             Pension Schöller ist seit über 130 Jahren ein Publikumsliebling – und das aus gutem Grund.
             Die Geschichte lebt von herrlich überdrehten Charakteren, temporeichen Szenen und dem universellen Humor
             menschlicher Schwächen: Eitelkeit, Neugier und der Wunsch, etwas Besonderes zu sein.
         </p>
         <p>
-            Die Murfelder Theatermacher bringen das Stück mit viel Herzblut, lokaler Würze und einem fantastischen
-            Ensemble auf die Bühne des Heinz-Neubauer-Kultursaals. Ein Abend für die ganze Familie!
+            Die Murfelder Theatermacher haben das Stück im Mai 2026 mit viel Herzblut, lokaler Würze und einem
+            fantastischen Ensemble auf die Bühne des Heinz-Neubauer-Kultursaals gebracht.
         </p>
 
-        <div style="text-align:center; margin-top: 20px;">
-            <a href="pension-schoeller.html#tickets" class="cta-button">🎟️ Jetzt Karten reservieren</a>
+        <div class="fakten" style="grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-top:40px">
+            <div class="fakt"><span>Genre</span><b>Schwank / Komödie</b></div>
+            <div class="fakt"><span>Autoren</span><b>Wilhelm Jacoby &amp; Carl Laufs</b></div>
+            <div class="fakt"><span>Uraufführung</span><b>1890 in Berlin</b></div>
+            <div class="fakt"><span>Sprache</span><b>Deutsch</b></div>
         </div>
     </section>
-</main>
 
-<footer>
-    <p>&copy; 2026 Murfelder Theatermacher | Über das Stück | Straß in der Steiermark</p>
-</footer>
+    <footer>
+        <div><b>Murfelder Theatermacher</b> · Straß in der Steiermark</div>
+        <div><a href="tel:+4367763087004">📞 0677 630 870 04</a> (10–12 Uhr)</div>
+    </footer>
 
 </body>
+
 </html>

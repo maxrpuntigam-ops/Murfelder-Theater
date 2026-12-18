@@ -3,11 +3,11 @@
 
 <head>
     <meta charset="UTF-8">
-    <link rel="icon" type="image/png" href="img/theater-masken.png">
-    <meta property="og:image" content="img/theater-masken.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Murfelder Theatermacher | Theater in Straß in der Steiermark</title>
-    <meta name="description" content="Die Murfelder Theatermacher aus Straß in der Steiermark: Theaterstücke, Benefiz-Playback-Shows und alle aktuellen Termine.">
+    <meta name="description" content="Die Murfelder Theatermacher aus Straß in der Steiermark: Theaterstücke, Benefiz-Playback-Shows und alle aktuellen Infos.">
+    <link rel="icon" type="image/png" href="img/theater-masken.png">
+    <meta property="og:image" content="img/theater-masken.png">
     <meta name="google-site-verification" content="RfzTc2wuk0JTg3kr1WT5eZcU139J2gB_CVBBs1msYYw" />
     <script type="application/ld+json">
     {
@@ -23,277 +23,101 @@
       }
     }
     </script>
-    <style>
-        body {
-            font-family: "Segoe UI", Arial, sans-serif;
-            margin: 0;
-            background-color: #f3f3f3;
-            color: #333;
-            line-height: 1.6;
-        }
-
-        header {
-            background: linear-gradient(135deg, #7b1e1e, #a82828);
-            color: white;
-            padding: 40px 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            margin: 10px 0;
-            font-size: 2.5em;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-            font-family: "Britanic bold", serif;
-        }
-
-        header img {
-            max-width: 100%;
-            width: 600px;
-            border-radius: 10px;
-            margin-bottom: 20px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
-        }
-
-        section {
-            background-color: white;
-            margin: 30px auto;
-            padding: 25px;
-            max-width: 900px;
-            border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-        }
-
-        h2 {
-            color: #7b1e1e;
-            margin-top: 0;
-            border-bottom: 2px solid #fbeaea;
-            padding-bottom: 5px;
-        }
-
-        ul {
-            list-style-type: none;
-            padding-left: 0;
-        }
-
-        li {
-            margin-bottom: 12px;
-            padding: 10px;
-            border-bottom: 1px solid #eee;
-        }
-
-        li:last-child {
-            border-bottom: none;
-        }
-
-        .highlight {
-            background-color: #fbeaea;
-            border-left: 6px solid #7b1e1e;
-        }
-
-        .karten {
-            background-color: #eee;
-            text-align: center;
-        }
-
-        .cta-button {
-            display: inline-block;
-            margin-top: 15px;
-            padding: 12px 25px;
-            background-color: #7b1e1e;
-            color: white !important;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #7b1e1e;
-            color: white;
-            margin-top: 40px;
-        }
-
-        a {
-            color: #7b1e1e;
-        }
-
-        .nav-zurueck {
-            max-width: 900px;
-            margin: 20px auto 0;
-            padding: 0 10px;
-        }
-
-        /* ── Nav-Buttons ── */
-        .nav-buttons {
-            display: flex;
-            gap: 15px;
-            flex-wrap: wrap;
-            justify-content: center;
-            max-width: 900px;
-            margin: 25px auto 0;
-            padding: 0 10px;
-        }
-
-        .nav-btn {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            padding: 14px 24px;
-            background: white;
-            color: #7b1e1e;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: bold;
-            font-size: 1em;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
-            border: 2px solid #fbeaea;
-            transition: background 0.2s, color 0.2s, transform 0.15s, box-shadow 0.2s;
-            flex: 1;
-            min-width: 200px;
-            justify-content: center;
-        }
-
-        .nav-btn:hover {
-            background: #7b1e1e;
-            color: white;
-            transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(123,30,30,0.25);
-        }
-
-        .nav-btn .btn-icon {
-            font-size: 1.4em;
-        }
-
-
-        .produktionen {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 20px;
-        }
-
-        .produktion {
-            display: block;
-            border: 2px solid #fbeaea;
-            border-radius: 10px;
-            padding: 20px;
-            text-decoration: none;
-            color: #333;
-            transition: transform 0.15s, box-shadow 0.2s, border-color 0.2s;
-        }
-
-        .produktion:hover {
-            transform: translateY(-2px);
-            border-color: #7b1e1e;
-            box-shadow: 0 6px 18px rgba(123, 30, 30, 0.15);
-        }
-
-        .produktion .jahr {
-            display: inline-block;
-            background: #7b1e1e;
-            color: white;
-            border-radius: 4px;
-            padding: 2px 10px;
-            font-size: 0.85em;
-            font-weight: bold;
-        }
-
-        .produktion h3 {
-            color: #7b1e1e;
-            margin: 10px 0 6px;
-        }
-
-        .produktion.aktuell {
-            background: #fbeaea;
-            border-color: #7b1e1e;
-        }
-
-        .rhythmus li {
-            display: flex;
-            gap: 12px;
-        }
-    </style>
-    <link rel="stylesheet" href="site-nav.css">
+    <link rel="stylesheet" href="site.css">
 </head>
 
 <body>
 
-    <nav class="site-nav" aria-label="Hauptmenü">
-        <ul>
-            <li><a href="index.html">Start</a></li>
-            <li class="hat-untermenue">
-                <button class="menu-toggle" type="button" aria-haspopup="true"
-                    onclick="this.parentElement.classList.toggle('offen')">Produktionen ▾</button>
-                <div class="untermenue">
-                    <a href="playback-2027.html">🎤 Benefiz-Playback-Show 2027<small>Unser nächster Auftritt</small></a>
-                    <a href="pension-schoeller.html">🎭 Pension Schöller 2026<small>Theaterstück · Rückblick</small></a>
-                    <a href="playback-2025.html">🎤 Benefiz-Playback-Show 2025<small>Rückblick</small></a>
-                </div>
-            </li>
-            <li><a href="Geschichte.html">Geschichte</a></li>
-            <li><a href="index.html#kontakt">Kontakt</a></li>
-        </ul>
-    </nav>
-
-    <header>
-        <img src="https://cdn.citiesapps.com/images/eyJidWNrZXQiOiJhcHBsaWNhdGlvbi1wcm9kLXBhZ2VzLWJ1Y2tldCIsImtleSI6ImViOWM2MzMxMDA0Y2MwNWM2YWFjZTc0Ni9pbWFnZXMvYmFubmVyLzE3MzEzMjA1MDkyODBfMjcyOTAxODQyXzQ3OTU4MzIyMDE3NzI5OV80MTg3NjU3MzkwMDI1NjQ4MzM0X24ucG5nIiwiZWRpdHMiOnsiY3JvcCI6eyJ3aWR0aCI6MTc1NCwiaGVpZ2h0Ijo3NTIsInRvcCI6MTU2LCJsZWZ0IjowfSwicm90YXRlIjowLCJyZXNpemUiOnsiZml0IjoiY292ZXIiLCJoZWlnaHQiOjU2Miwid2lkdGgiOjEzMTIsIndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZX19fQ=="
-            alt="Murfelder Theatermacher">
-        <p style="font-size: 20px;">Theater aus Straß in der Steiermark</p>
-        <h1>Murfelder Theatermacher</h1>
+    <header class="top">
+        <div class="top-inner">
+            <a class="logo" href="index.html"><img src="img/theater-masken.png" alt="">
+                <span>Murfelder Theatermacher<small>Theater aus Straß</small></span></a>
+        </div>
+        <nav class="menu" aria-label="Hauptmenü"><a href="index.html" class="aktiv">Start</a><a href="playback-2027.html">Playback-Show 2027</a><a href="pension-schoeller.html">Pension Schöller 2026</a><a href="playback-2025.html">Playback-Show 2025</a><a href="Geschichte.html">Verein</a><a href="index.html#kontakt">Kontakt</a></nav>
     </header>
+    <script>
+        (function () {
+            const m = document.querySelector('.menu'), a = m.querySelector('.aktiv');
+            if (a && m.scrollWidth > m.clientWidth) m.scrollLeft = a.offsetLeft - (m.clientWidth - a.offsetWidth) / 2;
+        })();
+    </script>
 
-    <main>
-        <section id="willkommen">
-            <h2>👋 Willkommen bei den Murfelder Theatermachern</h2>
-            <p>
-                Wir sind ein Laientheaterverein aus <strong>Straß in der Steiermark</strong> mit derzeit
-                <strong>16 Mitgliedern</strong>. Seit unserer Gründung 2019 bringen wir mit viel Herzblut
-                Komödien auf die Bühne und sorgen für Lachtränen bei Jung und Alt.
-            </p>
-            <p>Mehr über uns erfahren Sie in unserer <a href="Geschichte.html">Vereinsgeschichte</a>.</p>
-        </section>
+    <section class="hero" style="background-image:url(img/playback-2025/gross/029.jpg)">
+        <div class="hero-inhalt">
+            <div class="kicker">Als Nächstes · 2027</div>
+            <h1>Benefiz-Playback-Show</h1>
+            <p>Musik, Kostüme und ganz viel Spaß – für einen guten Zweck. Termin und Ort verraten wir bald!</p>
+            <a class="btn" href="playback-2027.html">Mehr zur Show</a>
+            <a class="btn hell" href="playback-2025.html">Rückblick 2025 ansehen</a>
+        </div>
+    </section>
 
-        <section class="highlight" id="rhythmus">
-            <h2>🔁 Unser Rhythmus</h2>
-            <ul class="rhythmus">
-                <li><span>🎭</span><span>Alle <strong>zwei Jahre</strong> ein neues <strong>Theaterstück</strong></span></li>
-                <li><span>🎤</span><span>Dazwischen eine <strong>Benefiz-Playback-Show</strong> für einen guten Zweck</span></li>
-            </ul>
-        </section>
+    <section class="wrap" id="produktionen">
+        <div class="kicker rot">Unsere Produktionen</div>
+        <h2>Bühne frei – seit 2019</h2>
+        <div class="grid">
+            <a class="karte" href="playback-2027.html">
+                <div class="bild" style="background-image:url(img/playback-2025/klein/006.jpg)"><span class="badge neu">2027 · bald</span></div>
+                <div class="txt">
+                    <div class="art">Benefiz-Playback-Show</div>
+                    <h3>Playback-Show 2027</h3>
+                    <p>Unsere nächste Show ist in Planung. Infos folgen in Kürze.</p>
+                    <span class="mehr">Zur Show →</span>
+                </div>
+            </a>
+            <a class="karte" href="pension-schoeller.html">
+                <div class="bild" style="background-image:url(img/Michi.jpg);background-position:center 25%"><span class="badge">Mai 2026</span></div>
+                <div class="txt">
+                    <div class="art">Theaterstück</div>
+                    <h3>Pension Schöller</h3>
+                    <p>Die Kultkomödie im Heinz-Neubauer-Kultursaal – mit Stück und Ensemble.</p>
+                    <span class="mehr">Zum Stück →</span>
+                </div>
+            </a>
+            <a class="karte" href="playback-2025.html">
+                <div class="bild" style="background-image:url(img/playback-2025/klein/054.jpg)"><span class="badge">6. Sept. 2025</span></div>
+                <div class="txt">
+                    <div class="art">Benefiz-Playback-Show</div>
+                    <h3>Playback-Show 2025</h3>
+                    <p>Ein bunter Abend für den guten Zweck – mit 61 Fotos zum Durchblättern.</p>
+                    <span class="mehr">Zur Galerie →</span>
+                </div>
+            </a>
+        </div>
+    </section>
 
-        <section id="produktionen">
-            <h2>🎬 Unsere Produktionen</h2>
-            <div class="produktionen">
-                <a href="playback-2027.html" class="produktion aktuell">
-                    <span class="jahr">2027</span>
-                    <h3>🎤 Benefiz-Playback-Show</h3>
-                    <p>Unser nächster Auftritt! Termin und Details folgen in Kürze.</p>
-                </a>
-                <a href="pension-schoeller.html" class="produktion">
-                    <span class="jahr">2026</span>
-                    <h3>🎭 Pension Schöller</h3>
-                    <p>Die Komödie im Heinz-Neubauer-Kultursaal, Mai 2026. Zum Rückblick mit Stück und Ensemble.</p>
-                </a>
-                <a href="playback-2025.html" class="produktion">
-                    <span class="jahr">2025</span>
-                    <h3>🎤 Benefiz-Playback-Show</h3>
-                    <p>Unsere Show am 6. September 2025 für einen guten Zweck. Zum Rückblick.</p>
-                </a>
+    <section class="band">
+        <div class="wrap zwei">
+            <div>
+                <div class="kicker">Der Verein</div>
+                <h2>Die Murfelder Theatermacher</h2>
+                <p style="opacity:.85;line-height:1.7">Wir sind ein Laientheaterverein aus Straß in der Steiermark. Mit viel
+                    Herzblut bringen wir Komödien auf die Bühne – und sorgen für Lachtränen bei Jung und Alt.
+                    <a href="Geschichte.html">Mehr über uns →</a></p>
+                <div class="rhythmus">
+                    <div>🎭 <b>Alle zwei Jahre</b><br>ein neues Theaterstück</div>
+                    <div>🎤 <b>Dazwischen</b><br>die Benefiz-Playback-Show</div>
+                </div>
+                <div class="zahlen">
+                    <div class="zahl"><b>2019</b>gegründet</div>
+                    <div class="zahl"><b>16</b>Mitglieder</div>
+                    <div class="zahl"><b>4</b>Stücke</div>
+                </div>
             </div>
-        </section>
+            <div class="foto" style="background-image:url(img/playback-2025/gross/061.jpg)"></div>
+        </div>
+    </section>
 
-        <section class="karten" id="kontakt">
-            <h2>📞 Kontakt</h2>
-            <p>
-                Fragen an die Murfelder Theatermacher?<br>
-                <a href="tel:+4367763087004" class="cta-button">📞 0677 630 870 04</a>
-            </p>
-            <p>(erreichbar zwischen 10 und 12 Uhr)</p>
-        </section>
-    </main>
+    <section class="wrap eng kontakt" id="kontakt">
+        <div class="kicker rot">Kontakt</div>
+        <h2>Fragen an uns?</h2>
+        <p>Rufen Sie uns gerne an – wir sind zwischen 10 und 12 Uhr erreichbar.</p>
+        <a class="btn dunkel tel" href="tel:+4367763087004">📞 0677 630 870 04</a>
+    </section>
 
     <footer>
-        <p>&copy; 2026 Murfelder Theatermacher | Startseite | Straß in der Steiermark</p>
+        <div><b>Murfelder Theatermacher</b> · Straß in der Steiermark</div>
+        <div><a href="tel:+4367763087004">📞 0677 630 870 04</a> (10–12 Uhr)</div>
     </footer>
 
 </body>
