@@ -306,7 +306,7 @@ h2 { font-size: 2.3em; margin: 6px 0 26px; color: var(--nacht); line-height: 1.1
 .ensemble { display: grid; grid-template-columns: repeat(6, 1fr); gap: 22px 18px; }
 .ensemble.alle { grid-template-columns: repeat(4, 1fr); gap: 30px 24px; }
 
-.person { text-align: center; cursor: pointer; background: none; border: none; font: inherit; color: inherit; padding: 0; }
+.person { align-self: start; text-align: center; cursor: pointer; background: none; border: none; font: inherit; color: inherit; padding: 0; }
 .person .rund {
     aspect-ratio: 1;
     border-radius: 50%;
